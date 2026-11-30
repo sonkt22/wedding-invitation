@@ -4,7 +4,7 @@
   "description": "A beautiful wedding invitation website.",
   "main": "src/index.html",
   "scripts": {
-    "start": "npx serve src -s -l tcp://0.0.0.0:${PORT:-3000}",
+    "start": "node ./node_modules/serve/build/main.js src -s -l tcp://0.0.0.0:${PORT:-3000}",
     "build": "echo 'Build step can be added here.'"
   },
   "keywords": [
