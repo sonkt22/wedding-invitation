@@ -4,7 +4,7 @@
   "description": "A beautiful wedding invitation website.",
   "main": "src/index.html",
   "scripts": {
-    "start": "live-server src --port=3000",
+    "start": "npx serve src -s -l tcp://0.0.0.0:${PORT:-3000}",
     "build": "echo 'Build step can be added here.'"
   },
   "keywords": [
@@ -17,7 +17,6 @@
   "author": "Your Name",
   "license": "MIT",
   "dependencies": {
-    "live-server": "^1.2.0",
     "serve": "^14.2.8"
   }
 }
