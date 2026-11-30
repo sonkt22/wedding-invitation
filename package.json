@@ -1,0 +1,22 @@
+{
+  "name": "wedding-invitation",
+  "version": "1.0.0",
+  "description": "A beautiful wedding invitation website.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src --port=3000",
+    "build": "echo 'Build step can be added here.'"
+  },
+  "keywords": [
+    "wedding",
+    "invitation",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "live-server": "^1.2.1"
+  }
+}

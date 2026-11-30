@@ -1,0 +1,43 @@
+{
+  "groom": {
+    "name": "Nguyễn Thanh Sơn",
+    "parents": [
+      "Nguyễn Khắc Thắng",
+      "Nguyễn Thị Sự"
+    ],
+    "address": "23 Nguyễn Thị Minh Khai, Phường Kon Tum, Tỉnh Quảng Ngãi"
+  },
+  "bride": {
+    "name": "Nguyễn Thị Trà My",
+    "parents": [
+      "Nguyễn Văn Anh",
+      "Lê Thị Thúy Nga"
+    ],
+    "address": "516 Tân An, Xã Iachim, Tỉnh Quảng Ngãi"
+  },
+  "date": "2027-01-15",
+  "lunarDate": "Ngày 08 tháng Chạp năm Bính Ngọ",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "reception": {
+    "guestArrival": "10:30",
+    "start": "11:00"
+  },
+  "location": {
+    "venue": "Nhà hàng 90",
+    "address": "587 Nguyễn Huệ, Phường Kon Tum, Tỉnh Quảng Ngãi"
+  },
+  "gallery": [
+    "assets/images/moment-01.jpg",
+    "assets/images/moment-02.jpg",
+    "assets/images/moment-03.jpg",
+    "assets/images/moment-04.jpg",
+    "assets/images/moment-05.jpg",
+    "assets/images/moment-06.jpg",
+    "assets/images/moment-07.jpg",
+    "assets/images/moment-08.jpg",
+    "assets/images/moment-09.jpg",
+    "assets/images/moment-10.jpg",
+    "assets/images/moment-11.jpg",
+    "assets/images/moment-12.jpg"
+  ]
+}
